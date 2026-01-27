@@ -1,7 +1,7 @@
 import telebot
 from telebot import types
 
-bot = telebot.TeleBot('rrrrr4343344rrrrggggvv')
+bot = telebot.TeleBot('Здесь должен быть токен бота')
 ADMIN_CHAT_ID = 1222222244444  # Куда отправлять заявки на замер
 
 # --- ЦЕНЫ (НАСТРОЙКИ) ---
